@@ -4,22 +4,22 @@ const app = express();
 app.use(express.json());
 
 // Datos de ejemplo para /lectura
-let arregloLectura = [1, 2, 3, 4];
+let Lectura = 4;
 
 // Datos de ejemplo para /lecturaBD
-let arregloLecturaBD = [1, 2, 3, 4];
+let LecturaBD = 4;
 
 // Cadena para errores
 let errores = "";
 
 // Endpoint GET /lectura
 app.get("/lectura", (req, res) => {
-  res.json(arregloLectura);
+  res.json(Lectura);
 });
 
 // Endpoint GET /lecturaBD
 app.get("/lecturaBD", (req, res) => {
-  res.json(arregloLecturaBD);
+  res.json(LecturaBD);
 });
 
 // Endpoint GET /Errores
@@ -29,8 +29,8 @@ app.get("/Errores", (req, res) => {
   } else {
     res.json({
       errores: errores,
-      arregloLectura: arregloLectura,
-      arregloLecturaBD: arregloLecturaBD
+      Lectura: Lectura,
+      LecturaBD: LecturaBD
     });
   }
   // Borrar la cadena después de cada llamado
